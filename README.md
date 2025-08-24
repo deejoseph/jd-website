@@ -4,7 +4,7 @@
 网站已通过 **GitHub Pages** 部署，任何人都可以在线访问。
 
 ## 在线访问
-[点击这里查看网站](https://deejoseph.github.io/my-website/)
+[点击这里查看网站](https://deejoseph.github.io/jd-website/)
 
 ## 功能特点
 - 首页展示个人简介
@@ -15,7 +15,7 @@
 ## 使用方法
 1. 克隆本仓库：
    ```bash
-   git clone https://github.com/deejoseph/my-website.git
+   git clone https://github.com/deejoseph/jd-website.git
    ```
 2. 打开 `index.html` 文件即可在本地浏览网站。
 
